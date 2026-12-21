@@ -1,7 +1,15 @@
 body {
-  background-color: #330066;
   font-family: Arial, Helvetica, sans serif;
   margin: 0;
+}
+
+body.blue-background {
+  background-color: #330066;
+}
+
+body.white-background {
+  background-color: #ffffff;
+  line-height: 1.8;
 }
 
 a:link {
@@ -25,3 +33,5 @@ sub {
 ul {
   list-style: none outside;
 }
+
+/* Table layout */
