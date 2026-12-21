@@ -3,13 +3,13 @@ body {
   margin: 0;
 }
 
-body.blue-background {
+.blue-background {
   background-color: #330066;
 }
 
-body.white-background {
+.white-background {
   background-color: #ffffff;
-  line-height: 1.8;
+  line-height: 1.5;
 }
 
 a:link {
@@ -29,14 +29,124 @@ ul {
   list-style: none;
 }
 
-/* Table layout */
-
-.page-layout {
-  width: 1139px;
+.text-center {
+  text-align: center;
 }
 
-.text-center {
+h1 {
+  font-size: 20px;
+}
 
+h1.etext {
+  color: #003366;
+}
+
+/* Layout */
+
+#main_content {
+  display: flex;
+  max-width: 1139px;
+  padding-bottom: 10px;
+  width: 100%;
+}
+
+.column-1 {
+  padding: 45px;
+}
+
+.column-2 {
+  border-left: 2px solid #330066;
+  background: white;
+  padding-top: 5px;
+}
+
+.main-menu {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.main-menu ul {
+  list-style: none;
+  margin: 0px 0px 10px;
+  padding: 0;
+}
+
+.main-menu li {
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+nav a:visited {
+  color: #15406B;
+}
+
+.sponsors {
+  padding: 0px 2px;
+}
+
+.sponsors a {
+  border-top: 1px solid #999;
+  display: block;
+  padding: 10px 4px 0px;
+  text-align: center;
+}
+
+.sponsors a img {
+  margin: 0;
+  max-width: 160px;
+}
+
+/* Homepage */
+
+.blue-background .column-1 {
+  background: #dcc0a3;
+  padding: 0px 8px;
+}
+
+.blue-background hr {
+  clear: both;
+}
+
+.book-preview {
+  margin-top: 12px;
+}
+
+.book-preview:first-of-type {
+  margin-top: 5px;
+}
+
+.book-preview img {
+  float: left;
+  margin-bottom: 12px;
+  margin-right: 10px;
+  margin-top: 1px;
+}
+
+.book-title {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 16px;
+  margin: 0;
+}
+
+.blue-background .column-2 {
+  border: none;
+  margin-left: 8px;
+}
+
+.blue-background .column-2 li:first-of-type {
+  margin-bottom: 15px;
+}
+
+/* Intro page */
+
+h1 + strong {
+  font-size: 16px;
+}
+
+/* Table layout */
+
+.tr {
+  display: flex;
 }
 
 .width-80 {
@@ -54,37 +164,3 @@ ul {
 .width-160px {
   width: 160px;
 }
-
-
-/*
-
-Replace
-<table border="0" width="90%">
-with 
-<div class="page-layout">
-
-Replace 
-<tr>
-with
-<div class="tr d-flex">
-
-Replace
-<td>
-with
-<div class="td">
-
-Replace 
-valign="top"
-
-Replace 
-<td width="110">
-with
-<div class="width-110">
-
-Replace
-<p></p><table width="80%" border="0" align="center"><tr><td><center><font style="font-face: Arial, Helvetica, sans serif;  font-size: 14;"><b>PREFACE.</b></font></center></td></tr></table>
-with
-<div class="width-80 text-center font-size-14">
-
-/* Sidebar */
-
