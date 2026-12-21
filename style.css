@@ -22,12 +22,7 @@ a:hover {
 
 div,
 p {
-  font-size: 16px;
-}
-
-sub {
-  font-size: 0.75em;
-  margin-bottom: .75em;
+  font-size: 12px;
 }
 
 ul {
