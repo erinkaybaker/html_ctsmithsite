@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+body.blue-background {
+  background-color: #330066;
+}
+
+body.white-background {
+  background-color: #ffffff;
+  line-height: 1.8;
+}
+
+a:link {
+  color: #15406B;
+}
+
+a:hover {
+  color: #996633;
+}
+
+div,
+p {
+  font-size: 12px;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Table layout */
+
+.page-layout {
+  width: 1139px;
+}
+
+.text-center {
+
+}
+
+.width-80 {
+  width: 80%;
+}
+
+.width-90 {
+  width: 90%;
+}
+
+.width-110px {
+  width: 110px;
+}
+
+.width-160px {
+  width: 160px;
+}
+
+
+/*
+
+Replace
+<table border="0" width="90%">
+with 
+<div class="page-layout">
+
+Replace 
+<tr>
+with
+<div class="tr d-flex">
+
+Replace
+<td>
+with
+<div class="td">
+
+Replace 
+valign="top"
+
+Replace 
+<td width="110">
+with
+<div class="width-110">
+
+Replace
+<p></p><table width="80%" border="0" align="center"><tr><td><center><font style="font-face: Arial, Helvetica, sans serif;  font-size: 14;"><b>PREFACE.</b></font></center></td></tr></table>
+with
+<div class="width-80 text-center font-size-14">
+
+/* Sidebar */
+
