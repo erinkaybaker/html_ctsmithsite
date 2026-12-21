@@ -1,41 +1,25 @@
-a:link {
-  color: #15406B;
-  font-family: Arial, Helvetica, sans-serif;
+body {
+  background-color: #330066;
+  font-family: Arial, Helvetica, sans serif;
+  margin: 0;
 }
 
-a:visited {
+a:link {
   color: #15406B;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 a:hover {
   color: #996633;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
-body {
-  margin-left: 0px;
-  margin-right: 0px;
-  margin-top: 0;
-  font-family: arial, sans serif;
-  background-color: #330066
+div,
+p {
+  font-size: 16px;
 }
 
 sub {
-  font-family: arial, sans serif;
-  font-size: 9pt;
+  font-size: 0.75em;
   margin-bottom: .75em;
-}
-
-p {
-  font-face: Arial, Helvetica, sans serif;
-  font-size: 12;
-  text-align: justify;
-}
-
-div {
-  font-face: Arial, Helvetica, sans serif;
-  font-size: 12;
 }
 
 ul {
