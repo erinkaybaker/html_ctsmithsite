@@ -51,7 +51,7 @@ h1.etext {
 }
 
 .column-1 {
-  padding: 45px;
+  padding: 0px 45px;
 }
 
 .column-2 {
@@ -143,6 +143,10 @@ h1 + strong {
   font-size: 16px;
 }
 
+.intro-page .column-1 {
+  padding-top: 45px;
+}
+
 /* Table layout */
 
 .tr {
@@ -163,4 +167,10 @@ h1 + strong {
 
 .width-160px {
   width: 160px;
+}
+
+.etext-title {
+  color: #003366;
+  font-weight: initial;
+  text-align: center;
 }
