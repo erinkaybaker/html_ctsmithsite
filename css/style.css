@@ -22,6 +22,11 @@ a:hover {
 
 div,
 p {
+  font-size: 16px;
+}
+
+.font-small div,
+.font-small p {
   font-size: 12px;
 }
 
@@ -87,7 +92,7 @@ nav a:visited {
 .sponsors a {
   border-top: 1px solid #999;
   display: block;
-  padding: 10px 4px 0px;
+  padding: 10px 4px 8px;
   text-align: center;
 }
 
@@ -153,19 +158,23 @@ h1 + strong {
   display: flex;
 }
 
-.width-80 {
+.td {
+  flex-grow: 1;
+}
+
+.w-80 {
   width: 80%;
 }
 
-.width-90 {
+.w-90 {
   width: 90%;
 }
 
-.width-110px {
+.w-110px {
   width: 110px;
 }
 
-.width-160px {
+.w-160px {
   width: 160px;
 }
 
