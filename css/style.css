@@ -20,9 +20,22 @@ a:hover {
   color: #996633;
 }
 
-div,
-p {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 1em 0;
+}
+
+body,
+h6 {
   font-size: 12px;
+}
+
+h4 {
+  font-size: 16px;
 }
 
 ul {
@@ -172,5 +185,38 @@ h1 + strong {
 .etext-title {
   color: #003366;
   font-weight: initial;
+  margin-top: 10px;
   text-align: center;
+}
+
+.toc a {
+  font-size: 16px;
+}
+
+/* prev/next */
+
+.prev-next {
+  margin-top: 55px;
+}
+
+.prev-next ul {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 + .prev-next {
+  margin-top: 0;
+  margin-bottom: 55px;
+}
+
+.prev-next ul li:not(:first-of-type):before {
+  content: '|';
+  margin-left: 8px;
+  margin-right: 8px;
+}
+
+.disabled-link {
+  color: #767676;
 }
