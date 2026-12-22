@@ -183,3 +183,8 @@ h1 + strong {
   font-weight: initial;
   text-align: center;
 }
+
+.table + .w-10 .tr .td:first-child {
+  flex-grow: 0;
+  width: 136px;
+}
